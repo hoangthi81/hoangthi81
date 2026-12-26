@@ -1,50 +1,24 @@
-
 <div align="center">
   <img src="./Bản đồ địa hình GIS đa lớp tương lai.png" alt="3D GIS terrain and spatial data layers" width="100%" />
 </div>
 
-<br>
+# Hi, I'm Hoàng Thi.
 
-## Beyond the Map
+I'm a GIS student developing my skills in artificial intelligence and data-driven problem solving. My geospatial background shapes how I approach problems, and I'm particularly interested in machine learning, AI agents and their applications to real-world data.
 
-I'm interested in exploring how spatial data can be transformed into meaningful maps, useful analyses, and interactive digital experiences.
+## Areas of interest
 
-This space documents my academic journey, GIS projects, and the technical skills I'm developing along the way.
+- **Artificial intelligence:** machine learning, AI agents and intelligent workflows.
+- **GeoAI & Earth observation:** applying AI to spatial data and remote sensing imagery.
+- **Data analysis:** exploring patterns, evaluating methods and communicating results.
+- **Geospatial applications:** WebGIS, interactive maps and spatial analysis.
 
-## Areas of Exploration
+## Selected work
 
-**GIS & Cartography**  
-Digital mapping and geographic information
-
-**Remote Sensing**  
-Satellite imagery and Earth observation
-
-**Spatial Data Analysis**  
-Exploring geographic patterns and spatial relationships
-
-**WebGIS**  
-Interactive maps and geospatial applications
-
-**Geospatial Programming**  
-Computational approaches to geographic problems
-
-## Selected Work
-
-I'm currently organizing my university projects into documented case studies.
-
-Each project will highlight its objectives, datasets, methodology, visual outputs, and my individual contributions.
+I'm organizing my projects into documented repositories, focusing on the problem, methodology, results and my own contributions. Project links will be added as they are ready to share.
 
 <!-- Featured projects will be added here. -->
 
-## Tools & Technologies
+## Connect
 
-This section will be updated with tools and technologies demonstrated through my academic projects.
-
-<!-- Add verified tools and technical skills here. -->
-
-## Let's Connect
-
-You can reach me through the contact information on my GitHub profile.
-
-LinkedIn and personal portfolio coming soon.
-  
+[Personal portfolio](https://lengochoangthi.id.vn/)
