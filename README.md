@@ -1,24 +1,25 @@
-<div align="center">
-  <img src="./Bản đồ địa hình GIS đa lớp tương lai.png" alt="3D GIS terrain and spatial data layers" width="100%" />
-</div>
+<p align="center">
+  <img src="./profile-banner.svg" alt="Lê Ngọc Hoàng Thi — Artificial Intelligence and GeoAI" width="100%" />
+</p>
 
-# Hi, I'm Hoàng Thi.
+<p align="center">
+  <a href="https://lengochoangthi.id.vn/"><strong>Explore my portfolio ↗</strong></a>
+</p>
 
-I'm a GIS student developing my skills in artificial intelligence and data-driven problem solving. My geospatial background shapes how I approach problems, and I'm particularly interested in machine learning, AI agents and their applications to real-world data.
+## About me
 
-## Areas of interest
+I'm a GIS student with a growing focus on artificial intelligence. I'm interested in building with machine learning and AI agents, and in exploring how AI can make real-world data more useful.
 
-- **Artificial intelligence:** machine learning, AI agents and intelligent workflows.
-- **GeoAI & Earth observation:** applying AI to spatial data and remote sensing imagery.
-- **Data analysis:** exploring patterns, evaluating methods and communicating results.
-- **Geospatial applications:** WebGIS, interactive maps and spatial analysis.
+## What I'm exploring
 
-## Selected work
+| Focus | Areas of interest |
+| :--- | :--- |
+| **Artificial Intelligence** | Machine learning, AI agents, intelligent workflows |
+| **GeoAI** | Computer vision, remote sensing, spatial data |
+| **Data & Applications** | Data analysis, visualization, interactive applications |
 
-I'm organizing my projects into documented repositories, focusing on the problem, methodology, results and my own contributions. Project links will be added as they are ready to share.
+## Selected projects
 
-<!-- Featured projects will be added here. -->
+I'm bringing together selected projects here, with clear documentation of the problem, approach, results and my contributions.
 
-## Connect
-
-[Personal portfolio](https://lengochoangthi.id.vn/)
+<!-- Selected public repositories will be linked here after review. -->
