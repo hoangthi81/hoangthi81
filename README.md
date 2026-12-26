@@ -1,25 +1,24 @@
-<p align="center">
-  <img src="./profile-banner.svg" alt="Lê Ngọc Hoàng Thi — Artificial Intelligence and GeoAI" width="100%" />
-</p>
+<div align="center">
+  <img src="./Bản đồ địa hình GIS đa lớp tương lai.png" alt="3D GIS terrain and spatial data layers" width="100%" />
+</div>
 
-<p align="center">
-  <a href="https://lengochoangthi.id.vn/"><strong>Explore my portfolio ↗</strong></a>
-</p>
+## Beyond the Map
 
-## About me
+I'm a GIS student developing my skills in artificial intelligence and data-driven problem solving. My geospatial background shapes how I approach problems, and I'm particularly interested in machine learning, AI agents and their applications to real-world data.
 
-I'm a GIS student with a growing focus on artificial intelligence. I'm interested in building with machine learning and AI agents, and in exploring how AI can make real-world data more useful.
+## Areas of interest
 
-## What I'm exploring
+- **Artificial intelligence:** machine learning, AI agents and intelligent workflows.
+- **GeoAI & Earth observation:** applying AI to spatial data and remote sensing imagery.
+- **Data analysis:** exploring patterns, evaluating methods and communicating results.
+- **Geospatial applications:** WebGIS, interactive maps and spatial analysis.
 
-| Focus | Areas of interest |
-| :--- | :--- |
-| **Artificial Intelligence** | Machine learning, AI agents, intelligent workflows |
-| **GeoAI** | Computer vision, remote sensing, spatial data |
-| **Data & Applications** | Data analysis, visualization, interactive applications |
+## Selected work
 
-## Selected projects
+I'm organizing my projects into documented repositories, focusing on the problem, methodology, results and my own contributions. Project links will be added as they are ready to share.
 
-I'm bringing together selected projects here, with clear documentation of the problem, approach, results and my contributions.
+<!-- Featured projects will be added here. -->
 
-<!-- Selected public repositories will be linked here after review. -->
+## Connect
+
+[Personal portfolio](https://lengochoangthi.id.vn/)
