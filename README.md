@@ -17,19 +17,19 @@ My background in spatial data has given me a practical foundation in data modeli
 ### [RoutePOI HCM](https://github.com/hoangthi81/routepoi)
 *Agentic AI · Spatial optimization · WebGIS*
 
-A Vietnamese-language route assistant that connects conversational intent to geospatial tools, POI ranking and multi-stop optimization. I contributed to natural-language understanding and response, algorithms, the WebGIS interface, testing and coordination. The case study includes documented algorithm comparisons, fallback rules, demonstration captures and field verification.
+A Vietnamese-language route assistant that connects conversational intent to geospatial tools, POI ranking and multi-stop optimization. I contributed to natural-language understanding and response, algorithms, the WebGIS interface, testing and coordination. The case study illustrates algorithm selection, fallback rules, project demonstrations and preliminary field checks.
 
 ### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
 *Mobile accessibility · Team leader*
 
-Finding rentals by road-network reach rather than only straight-line distance. I developed native geolocation, accessibility search and route visualization, including fallback behavior when services fail.
+Finding rentals by road-network reach rather than only straight-line distance. I led the team and integrated mobile geolocation, isochrone-based search and route visualization, including fallback behavior.
 
 ### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
 *Spatial systems integration · GIS server development*
 
-Bringing operational records and geographic context into a single decision-support map. I built the GIS service integration, resolved coordinate alignment issues, designed status-based map styles and configured tile caching.
+Bringing operational records and geographic context into a single decision-support map. I configured and tested GeoServer/PostGIS map services, checked coordinate consistency, designed status-based SLD styles and configured tile caching.
 
-Explore each case study for the architecture, problem-solving decisions, my contributions and documented outcomes. Application source remains private where public release has not been cleared.
+Explore each case study for the architecture, technical decisions and my contributions.
 
 ## Technical interests and experience
 
