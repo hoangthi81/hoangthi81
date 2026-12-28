@@ -14,6 +14,11 @@ My background in spatial data has given me a practical foundation in data modeli
 
 ## Selected work
 
+### [RoutePOI HCM](https://github.com/hoangthi81/routepoi)
+*Agentic AI · Spatial optimization · WebGIS*
+
+A Vietnamese-language route assistant that connects conversational intent to geospatial tools, POI ranking and multi-stop optimization. I contributed to natural-language understanding and response, algorithms, the WebGIS interface, testing and coordination. The case study includes documented algorithm comparisons, fallback rules, demonstration captures and field verification.
+
 ### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
 *Mobile accessibility · Team leader*
 
