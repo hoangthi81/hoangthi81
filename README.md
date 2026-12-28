@@ -18,6 +18,8 @@ I'm a final-year GIS student at Nong Lam University, Ho Chi Minh City, with a gr
 
 ## Technologies and experience
 
+**Languages used in projects:** `Python` · `SQL` · `JavaScript` · `TypeScript` · `PHP` · `HTML/CSS`
+
 | Area | Tools and concepts |
 | --- | --- |
 | AI & data | Python, machine-learning fundamentals, AI agents, model evaluation |
