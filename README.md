@@ -2,49 +2,44 @@
   <img src="./GitHub-Banner-AI-GeoAI-Concept.png" alt="AI and geospatial data representation" width="100%" />
 </div>
 
-## Beyond the Map
+## About me
 
-I'm a final-year GIS student at Nong Lam University, Ho Chi Minh City, exploring applied AI, machine learning and geospatial technology. I'm particularly interested in systems that make complex data useful for real decisions.
+I'm a final-year GIS student at Nong Lam University with a growing focus on **applied AI and machine learning**. My interests lie in building intelligent systems that turn data into useful decisions, particularly when understanding language, location and real-world constraints is equally important.
 
-My background in spatial data has given me a practical foundation in data modeling, working with APIs, building interactive applications and troubleshooting how different system components work together. I'm now developing that foundation toward intelligent workflows and AI-driven solutions.
-
-**Current focus:** Applied AI · Machine learning · GeoAI  
-**Experience:** GIS Intern at GTEL OTS  
-**Education:** Information Systems / GIS, Nong Lam University
-
-## Selected work
-
-### [RoutePOI HCM](https://github.com/hoangthi81/routepoi)
-*Agentic AI · Spatial optimization · WebGIS*
-
-A Vietnamese-language route assistant that connects conversational intent to geospatial tools, POI ranking and multi-stop optimization. I contributed to natural-language understanding and response, algorithms, the WebGIS interface, testing and coordination. The case study illustrates algorithm selection, fallback rules, project demonstrations and preliminary field checks.
-
-### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
-*Mobile accessibility · Team leader*
-
-Finding rentals by road-network reach rather than only straight-line distance. I led the team and integrated mobile geolocation, isochrone-based search and route visualization, including fallback behavior.
-
-### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
-*Spatial systems integration · GIS server development*
-
-Bringing operational records and geographic context into a single decision-support map. I configured and tested GeoServer/PostGIS map services, checked coordinate consistency, designed status-based SLD styles and configured tile caching.
-
-Explore each case study for the architecture, technical decisions and my contributions.
-
-## Technical interests and experience
-
-I'm building towards AI and GeoAI through projects that combine data, software and an understanding of practical user needs.
-
-| Area | Tools and concepts |
-| :--- | :--- |
-| AI & data | Python, machine-learning fundamentals, AI agents, model evaluation |
-| Geospatial systems | QGIS, ArcGIS, spatial analysis, remote sensing |
-| Spatial backend | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
-| Web & mobile mapping | Leaflet, GeoJSON, Ionic/Angular, Capacitor |
-| Spatial workflows | Network routing, proximity analysis, isochrones |
-
-**Languages used in projects:** Python · SQL · JavaScript · TypeScript · PHP · HTML/CSS
-
-## More about my work
+Through team projects and my GIS internship at GTEL OTS, I've gained experience in spatial data processing, system integration and application development. I'm especially interested in AI agents, optimization and the intersection of AI and geospatial technology.
 
 [Personal portfolio](https://lengochoangthi.id.vn/)
+
+## Selected projects
+
+### [RoutePOI HCM](https://github.com/hoangthi81/routepoi)
+`Agentic AI` · `Spatial optimization` · `WebGIS`
+
+A Vietnamese-language route-planning assistant that translates natural-language requests into spatial queries, ranks relevant places and optimizes multi-stop itineraries. Its algorithm selection and fallback logic connect conversational AI with practical geographic constraints.
+
+**My contribution:** Natural-language interaction, algorithm and interface work, testing and team coordination.
+
+### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
+`Mobile GIS` · `Accessibility analysis` · `Team leadership`
+
+An Android rental discovery app that evaluates accessibility through the road network rather than straight-line distance alone, combining searchable rental criteria with location-aware mapping and routing.
+
+**My contribution:** Team leadership, interactive mapping, Android geolocation, isochrone search and route visualization.
+
+### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
+`GIS services` · `Spatial databases` · `Urban logistics`
+
+A geographic decision-support application for managing and visualizing urban supply-chain information. The project connects operational records with spatial data and explores map-service infrastructure.
+
+**My contribution:** GeoServer and PostGIS configuration, WMS/WFS publication and validation, coordinate consistency, status-based SLD styling and tile caching.
+
+## Technical toolkit
+
+| Focus | Tools & methods |
+| :--- | :--- |
+| AI & data | Python, machine-learning fundamentals, AI agents, model evaluation |
+| Spatial analysis | QGIS, ArcGIS, remote sensing, network analysis, multi-criteria decision-making |
+| Spatial infrastructure | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
+| Interactive applications | Leaflet, GeoJSON, Ionic/Angular, Capacitor, REST APIs |
+
+**Languages across projects:** Python · SQL · JavaScript · TypeScript · PHP · HTML/CSS
