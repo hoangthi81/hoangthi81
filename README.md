@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./GitHub-Banner-AI-GeoAI-Concept.png" alt="AI and geospatial data representation" width="100%" />
+  <img src="https://github.com/hoangthi81/hoangthi81/raw/10761c39ab59703365e7846aa158b3a1ca452723/GitHub-Banner-AI-GeoAI-Concept.png" alt="AI, 3D geospatial layers and transportation networks" width="100%" />
 </div>
 
 ## About me
