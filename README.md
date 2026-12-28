@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Bản đồ địa hình GIS đa lớp tương lai.png" alt="3D GIS terrain and spatial data layers" width="100%" />
+  <img src="./GitHub-Banner-AI-GeoAI-Concept.png" alt="AI and geospatial data representation" width="100%" />
 </div>
 
 ## Beyond the Map
