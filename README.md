@@ -14,12 +14,17 @@ My background in spatial data has given me a practical foundation in data modeli
 
 ## Selected work
 
-| Project | Problem addressed | My role |
-| :--- | :--- | :--- |
-| [**Supply Chain WebGIS**](https://github.com/hoangthi81/supply-chain-webgis) | Connect operational logistics records to a spatial decision-support map. | Spatial data services, CRS alignment, cartographic styling and GeoServer integration. |
-| [**Thủ Đức MapStay**](https://github.com/hoangthi81/thu-duc-mapstay) | Find rental rooms using location, road-network accessibility and user preferences. | Team leadership, Android geolocation, accessibility modeling and resilient route visualization. |
+### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
+*Mobile accessibility · Team leader*
 
-Each case study explains the architecture, design decisions, my specific contribution and reported outcomes. Source code is maintained privately where public release has not been cleared.
+Finding rentals by road-network reach rather than only straight-line distance. I developed native geolocation, accessibility search and route visualization, including fallback behavior when services fail.
+
+### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
+*Spatial systems integration · GIS server development*
+
+Bringing operational records and geographic context into a single decision-support map. I built the GIS service integration, resolved coordinate alignment issues, designed status-based map styles and configured tile caching.
+
+Explore each case study for the architecture, problem-solving decisions, my contributions and documented outcomes. Application source remains private where public release has not been cleared.
 
 ## Technical interests and experience
 
