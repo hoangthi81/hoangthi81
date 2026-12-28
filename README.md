@@ -4,30 +4,41 @@
 
 ## Beyond the Map
 
-I'm a final-year GIS student at Nong Lam University, driven by a growing interest in artificial intelligence. My geospatial background has taught me to think about how data is collected, represented and interpreted. I'm now exploring how machine learning and intelligent systems can turn that data into useful decisions.
+I'm a final-year GIS student at Nong Lam University, Ho Chi Minh City, with a growing focus on applied artificial intelligence. My background in spatial data and geographic information systems has taught me to approach problems through data, context and real-world constraints. I'm interested in how machine learning and intelligent workflows can help turn data into useful decisions.
 
-**Education:** Nong Lam University, Ho Chi Minh City · Information Systems / GIS  
-**Experience:** GIS Intern at GTEL OTS
+**Education:** Information Systems / GIS, Nong Lam University  
+**Experience:** GIS Intern at GTEL OTS  
+**Focus:** Applied AI, machine learning and geospatial technology
 
-## Technical interests & experience
+## What I'm exploring
 
-- **AI & data:** machine learning, AI agents, data analysis and evaluation. Currently developing my skills in these areas.
-- **Geospatial systems:** spatial analysis, remote sensing, QGIS, ArcGIS and PostgreSQL/PostGIS.
-- **Applied development:** WebGIS, Leaflet, GeoServer, spatial APIs and Python-based prototypes.
+- **Artificial intelligence:** developing practical skills in machine learning, AI agents, data preparation, evaluation and workflow automation.
+- **GeoAI and Earth observation:** exploring how spatial and remote sensing data can inform analytical models and decisions.
+- **Applied geospatial development:** working with spatial databases, web services and interactive map applications.
+
+## Technologies and experience
+
+| Area | Tools and concepts |
+| --- | --- |
+| AI & data | Python, machine-learning fundamentals, AI agents, model evaluation |
+| Geospatial systems | QGIS, ArcGIS, spatial analysis, remote sensing |
+| Spatial databases & services | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
+| Web & mobile mapping | Leaflet, GeoJSON, Ionic/Angular, Capacitor |
+| Spatial workflows | Network routing, proximity analysis, isochrones |
 
 ## Selected projects
 
 ### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
-*Team project · GIS server and spatial services*
+*Urban logistics · Team project · GIS server development*
 
-A map-based logistics prototype for visualizing distribution networks, searching nearby locations and planning routes. My contribution focused on GeoServer, map styling and integration with the spatial database.
+A map-based logistics prototype for exploring distribution networks, searching nearby delivery points and planning routes. My contribution focused on publishing spatial data from PostGIS through GeoServer, styling geographic layers and integrating map services with Leaflet.
 
 ### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
-*Geospatial application · Early prototype*
+*Mobile GIS · Team leader & geospatial interaction development*
 
-An interactive map and spatial query backend exploring location-based rental searches with Ionic, Leaflet, Flask and PostGIS.
+An Android-oriented rental-room search prototype combining mobile GPS, road-network search areas, attribute filters and routing. I coordinated the team and worked on mobile map interaction, geolocation, isochrone/buffer workflows and OSRM route visualization.
 
-Project pages describe the scope, tools and development status. Source code is private where release permission has not been established.
+Each project has a dedicated page with its purpose, architecture, technology, contribution and limitations. Code remains private where public release has not been cleared.
 
 ## More about my work
 
