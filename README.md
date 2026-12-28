@@ -4,21 +4,31 @@
 
 ## Beyond the Map
 
-I'm a GIS student developing my skills in artificial intelligence and data-driven problem solving. My geospatial background shapes how I approach problems, and I'm particularly interested in machine learning, AI agents and their applications to real-world data.
+I'm a final-year GIS student at Nong Lam University, driven by a growing interest in artificial intelligence. My geospatial background has taught me to think about how data is collected, represented and interpreted. I'm now exploring how machine learning and intelligent systems can turn that data into useful decisions.
 
-## Areas of interest
+**Education:** Nong Lam University, Ho Chi Minh City · Information Systems / GIS  
+**Experience:** GIS Intern at GTEL OTS
 
-- **Artificial intelligence:** machine learning, AI agents and intelligent workflows.
-- **GeoAI & Earth observation:** applying AI to spatial data and remote sensing imagery.
-- **Data analysis:** exploring patterns, evaluating methods and communicating results.
-- **Geospatial applications:** WebGIS, interactive maps and spatial analysis.
+## Technical interests & experience
 
-## Selected work
+- **AI & data:** machine learning, AI agents, data analysis and evaluation. Currently developing my skills in these areas.
+- **Geospatial systems:** spatial analysis, remote sensing, QGIS, ArcGIS and PostgreSQL/PostGIS.
+- **Applied development:** WebGIS, Leaflet, GeoServer, spatial APIs and Python-based prototypes.
 
-I'm organizing my projects into documented repositories, focusing on the problem, methodology, results and my own contributions. Project links will be added as they are ready to share.
+## Selected projects
 
-<!-- Featured projects will be added here. -->
+### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
+*Team project · GIS server and spatial services*
 
-## Connect
+A map-based logistics prototype for visualizing distribution networks, searching nearby locations and planning routes. My contribution focused on GeoServer, map styling and integration with the spatial database.
+
+### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
+*Geospatial application · Early prototype*
+
+An interactive map and spatial query backend exploring location-based rental searches with Ionic, Leaflet, Flask and PostGIS.
+
+Project pages describe the scope, tools and development status. Source code is private where release permission has not been established.
+
+## More about my work
 
 [Personal portfolio](https://lengochoangthi.id.vn/)
