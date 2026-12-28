@@ -4,43 +4,36 @@
 
 ## Beyond the Map
 
-I'm a final-year GIS student at Nong Lam University, Ho Chi Minh City, with a growing focus on applied artificial intelligence. My background in spatial data and geographic information systems has taught me to approach problems through data, context and real-world constraints. I'm interested in how machine learning and intelligent workflows can help turn data into useful decisions.
+I'm a final-year GIS student at Nong Lam University, Ho Chi Minh City, exploring applied AI, machine learning and geospatial technology. I'm particularly interested in systems that make complex data useful for real decisions.
 
-**Education:** Information Systems / GIS, Nong Lam University  
+My background in spatial data has given me a practical foundation in data modeling, working with APIs, building interactive applications and troubleshooting how different system components work together. I'm now developing that foundation toward intelligent workflows and AI-driven solutions.
+
+**Current focus:** Applied AI · Machine learning · GeoAI  
 **Experience:** GIS Intern at GTEL OTS  
-**Focus:** Applied AI, machine learning and geospatial technology
+**Education:** Information Systems / GIS, Nong Lam University
 
-## What I'm exploring
+## Selected work
 
-- **Artificial intelligence:** developing practical skills in machine learning, AI agents, data preparation, evaluation and workflow automation.
-- **GeoAI and Earth observation:** exploring how spatial and remote sensing data can inform analytical models and decisions.
-- **Applied geospatial development:** working with spatial databases, web services and interactive map applications.
+| Project | Problem addressed | My role |
+| :--- | :--- | :--- |
+| [**Supply Chain WebGIS**](https://github.com/hoangthi81/supply-chain-webgis) | Connect operational logistics records to a spatial decision-support map. | Spatial data services, CRS alignment, cartographic styling and GeoServer integration. |
+| [**Thủ Đức MapStay**](https://github.com/hoangthi81/thu-duc-mapstay) | Find rental rooms using location, road-network accessibility and user preferences. | Team leadership, Android geolocation, accessibility modeling and resilient route visualization. |
 
-## Technologies and experience
+Each case study explains the architecture, design decisions, my specific contribution and reported outcomes. Source code is maintained privately where public release has not been cleared.
 
-**Languages used in projects:** `Python` · `SQL` · `JavaScript` · `TypeScript` · `PHP` · `HTML/CSS`
+## Technical interests and experience
+
+I'm building towards AI and GeoAI through projects that combine data, software and an understanding of practical user needs.
 
 | Area | Tools and concepts |
-| --- | --- |
+| :--- | :--- |
 | AI & data | Python, machine-learning fundamentals, AI agents, model evaluation |
 | Geospatial systems | QGIS, ArcGIS, spatial analysis, remote sensing |
-| Spatial databases & services | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
+| Spatial backend | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
 | Web & mobile mapping | Leaflet, GeoJSON, Ionic/Angular, Capacitor |
 | Spatial workflows | Network routing, proximity analysis, isochrones |
 
-## Selected projects
-
-### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
-*Urban logistics · Team project · GIS server development*
-
-A map-based logistics prototype for exploring distribution networks, searching nearby delivery points and planning routes. My contribution focused on publishing spatial data from PostGIS through GeoServer, styling geographic layers and integrating map services with Leaflet.
-
-### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
-*Mobile GIS · Team leader & geospatial interaction development*
-
-An Android-oriented rental-room search prototype combining mobile GPS, road-network search areas, attribute filters and routing. I coordinated the team and worked on mobile map interaction, geolocation, isochrone/buffer workflows and OSRM route visualization.
-
-Each project has a dedicated page with its purpose, architecture, technology, contribution and limitations. Code remains private where public release has not been cleared.
+**Languages used in projects:** Python · SQL · JavaScript · TypeScript · PHP · HTML/CSS
 
 ## More about my work
 
