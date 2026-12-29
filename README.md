@@ -19,6 +19,13 @@ A Vietnamese-language route-planning assistant that translates natural-language 
 
 **My contribution:** Natural-language interaction, algorithm and interface work, testing and team coordination.
 
+### [Accessibility-Aware GCP Optimization](https://github.com/hoangthi81/uav-gcp-optimization)
+`Evolutionary AI` · `Multi-objective optimization` · `Research · SAE 2026`
+
+Research on balancing the spatial distribution, terrain suitability and field accessibility of ground control points for UAV photogrammetry, with an interactive WebGIS for reviewing layouts and survey plans.
+
+**My contribution:** Genetic Algorithm and NSGA-II optimization, system feature improvements, and primary research presentation at SAE 2026.
+
 ### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
 `Mobile GIS` · `Accessibility analysis` · `Team leadership`
 
@@ -37,7 +44,7 @@ A geographic decision-support application for managing and visualizing urban sup
 
 | Focus | Tools & methods |
 | :--- | :--- |
-| AI & data | Python, machine-learning fundamentals, AI agents, model evaluation |
+| AI & data | Python, machine-learning fundamentals, AI agents, model evaluation, GA, NSGA-II |
 | Spatial analysis | QGIS, ArcGIS, remote sensing, network analysis, multi-criteria decision-making |
 | Spatial infrastructure | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
 | Interactive applications | Leaflet, GeoJSON, Ionic/Angular, Capacitor, REST APIs |
