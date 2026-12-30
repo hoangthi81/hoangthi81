@@ -26,6 +26,13 @@ Research on balancing the spatial distribution, terrain suitability and field ac
 
 **My contribution:** Genetic Algorithm and NSGA-II optimization, system feature improvements, and primary research presentation at SAE 2026.
 
+### [FruitLab](https://github.com/hoangthi81/fruitlab-ai)
+`Computer vision` · `Transfer learning` · `Model evaluation`
+
+A comparative image-classification project evaluating SVM, Random Forest and MobileNetV2 for joint fruit-type and freshness recognition, with a local application for inspecting predictions and experimental results.
+
+**My contribution:** Team leadership, research coordination and final project delivery.
+
 ### [Thủ Đức MapStay](https://github.com/hoangthi81/thu-duc-mapstay)
 `Mobile GIS` · `Accessibility analysis` · `Team leadership`
 
@@ -40,13 +47,22 @@ A geographic decision-support application for managing and visualizing urban sup
 
 **My contribution:** GeoServer and PostGIS configuration, WMS/WFS publication and validation, coordinate consistency, status-based SLD styling and tile caching.
 
+### [Smart IoT Security Locker](https://github.com/hoangthi81/smart-iot-security-locker)
+`Embedded systems` · `MQTT` · `Cloud monitoring`
+
+A physical RFID locker prototype combining device-level access control and automatic locking with Telegram alerts, image capture and ThingsBoard event visualization.
+
+**My contribution:** Team project development and technical documentation review.
+
 ## Technical toolkit
 
 | Focus | Tools & methods |
 | :--- | :--- |
-| AI & data | Python, machine-learning fundamentals, AI agents, model evaluation, GA, NSGA-II |
+| AI & data | Python, scikit-learn, PyTorch, computer vision, AI agents, model evaluation, GA, NSGA-II |
 | Spatial analysis | QGIS, ArcGIS, remote sensing, network analysis, multi-criteria decision-making |
 | Spatial infrastructure | PostgreSQL, PostGIS, GeoServer, WMS/WFS, SLD |
 | Interactive applications | Leaflet, GeoJSON, Ionic/Angular, Capacitor, REST APIs |
+| IoT & embedded | ESP8266, RFID, MQTT, Telegram Bot API, ThingsBoard |
 
-**Languages across projects:** Python · SQL · JavaScript · TypeScript · PHP · HTML/CSS
+**Languages across projects:** Python · SQL · JavaScript · TypeScript · C++ · PHP · HTML/CSS
+
