@@ -40,19 +40,19 @@ An Android rental discovery app that evaluates accessibility through the road ne
 
 **My contribution:** Team leadership, interactive mapping, Android geolocation, isochrone search and route visualization.
 
-### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
-`GIS services` · `Spatial databases` · `Urban logistics`
-
-A geographic decision-support application for managing and visualizing urban supply-chain information. The project connects operational records with spatial data and explores map-service infrastructure.
-
-**My contribution:** GeoServer and PostGIS configuration, WMS/WFS publication and validation, coordinate consistency, status-based SLD styling and tile caching.
-
 ### [Smart IoT Security Locker](https://github.com/hoangthi81/smart-iot-security-locker)
 `Embedded systems` · `MQTT` · `Cloud monitoring`
 
 A physical RFID locker prototype combining device-level access control and automatic locking with Telegram alerts, image capture and ThingsBoard event visualization.
 
 **My contribution:** Team project development and technical documentation review.
+
+### [Supply Chain WebGIS](https://github.com/hoangthi81/supply-chain-webgis)
+`GIS services` · `Spatial databases` · `Urban logistics`
+
+A geographic decision-support application for managing and visualizing urban supply-chain information. The project connects operational records with spatial data and explores map-service infrastructure.
+
+**My contribution:** GeoServer and PostGIS configuration, WMS/WFS publication and validation, coordinate consistency, status-based SLD styling and tile caching.
 
 ## Technical toolkit
 
